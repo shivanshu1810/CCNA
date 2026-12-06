@@ -15,6 +15,10 @@ Only two devices:
 - **Web Server** — serves the web page and answers DNS
 - **Web Client** — a PC with a web browser
 
+In the Physical view, the same setup sits in the Main Wiring Closet: the server is in the rack, the client PC is on the table, and one cable run joins them. Everything in this lab travels over that one link.
+
+![The physical setup — server in the rack, client on the table](images/03-wiring-closet.png)
+
 ## Part 1: Examine HTTP web traffic
 
 1. Switch Packet Tracer from Realtime to **Simulation** mode. Time stops, and every packet becomes an event I can step through.
@@ -77,3 +81,4 @@ The receiving side unwraps the package layer by layer, in the reverse order.
 | `A3SSharma.pka` | The Packet Tracer activity file |
 | `images/01-topology.png` | The setup and the activity objectives |
 | `images/02-simulation-events.png` | The event list from the simulation |
+| `images/03-wiring-closet.png` | The physical setup in the Main Wiring Closet |
