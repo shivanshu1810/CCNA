@@ -1,0 +1,21 @@
+enable
+configure terminal
+hostname R1
+enable secret class
+service password-encryption
+banner motd #Authorized access only#
+interface gigabitEthernet0/0
+ description Link to S1 - office LAN
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+ exit
+line console 0
+ password cisco
+ login
+ exit
+line vty 0 4
+ password cisco
+ login
+ exit
+end
+copy running-config startup-config

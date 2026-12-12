@@ -1,0 +1,8 @@
+enable
+configure terminal
+interface fastEthernet0/2
+ description Staff-PC2
+ no shutdown
+ exit
+end
+copy running-config startup-config

@@ -1,0 +1,10 @@
+enable
+configure terminal
+service timestamps log datetime msec
+logging host 192.168.10.5
+logging trap informational
+snmp-server community public RO
+snmp-server location Office lab
+snmp-server contact IT Support
+end
+copy running-config startup-config

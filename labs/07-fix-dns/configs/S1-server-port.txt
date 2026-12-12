@@ -1,0 +1,9 @@
+enable
+configure terminal
+interface fastEthernet0/5
+ description Server1 - DNS and intranet
+ switchport mode access
+ switchport access vlan 10
+ exit
+end
+copy running-config startup-config

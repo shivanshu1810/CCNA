@@ -1,0 +1,23 @@
+enable
+configure terminal
+interface gigabitEthernet0/0
+ no ip address
+ no shutdown
+ exit
+interface gigabitEthernet0/0.10
+ description Staff VLAN 10 gateway
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ exit
+interface gigabitEthernet0/0.20
+ description Guest VLAN 20 gateway
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ exit
+access-list 110 deny ip 192.168.20.0 0.0.0.255 192.168.10.0 0.0.0.255
+access-list 110 permit ip any any
+interface gigabitEthernet0/0.20
+ ip access-group 110 in
+ exit
+end
+copy running-config startup-config

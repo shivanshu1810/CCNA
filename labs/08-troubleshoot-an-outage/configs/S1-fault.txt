@@ -1,0 +1,6 @@
+enable
+configure terminal
+interface fastEthernet0/2
+ shutdown
+ exit
+end

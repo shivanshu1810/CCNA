@@ -1,0 +1,31 @@
+enable
+configure terminal
+vlan 10
+ name STAFF
+ exit
+vlan 20
+ name GUEST
+ exit
+interface range fastEthernet0/1-2
+ switchport mode access
+ switchport access vlan 10
+ exit
+interface range fastEthernet0/3-4
+ switchport mode access
+ switchport access vlan 20
+ exit
+interface gigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+ exit
+interface vlan1
+ no ip address
+ shutdown
+ exit
+interface vlan10
+ ip address 192.168.10.2 255.255.255.0
+ no shutdown
+ exit
+ip default-gateway 192.168.10.1
+end
+copy running-config startup-config
