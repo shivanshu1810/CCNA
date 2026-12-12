@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab. This is lab 1 of a 6-lab office network series (Projects 4 to 9). Each lab builds on the one before it.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`04-small-office-network.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** Build a small office network with one router, one switch and two workstations, then prove every device can reach every other device.
 
@@ -72,3 +72,4 @@ If a ping fails, check in this order: cable and link lights, PC IP and gateway, 
 | --- | --- |
 | `configs/R1.txt` | Router config to paste into the CLI |
 | `configs/S1.txt` | Switch config to paste into the CLI |
+| `04-small-office-network.pkt` | The built Packet Tracer lab, ready to open and test |

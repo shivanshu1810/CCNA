@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab. Lab 4 of the 6-lab office network series. Start from the finished Project 6 file and save a copy as `07-fix-dns.pkt`.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`07-fix-dns.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** Users can reach the office server by IP but not by name. Restore the internal DNS record and test the service by name.
 
@@ -79,3 +79,4 @@ Note: guest PCs cannot use this DNS server. The Project 5 ACL blocks guest traff
 | File | What it is |
 | --- | --- |
 | `configs/S1-server-port.txt` | Puts Fa0/5 in the staff VLAN |
+| `07-fix-dns.pkt` | The built Packet Tracer lab, ready to open and test |

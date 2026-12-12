@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab plus a small Python monitor. Lab 6 of the 6-lab office network series. Start from the finished Project 8 file and save a copy as `09-monitoring-and-alerts.pkt`.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`09-monitoring-and-alerts.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** Know a device is down before a user reports it. Trigger a test alert by taking a lab device offline, then verify recovery.
 
@@ -67,3 +67,4 @@ No extra libraries are needed. It uses the system `ping` command on Windows, mac
 | `configs/R1-logging.txt` | R1 syslog and SNMP settings |
 | `configs/S1-logging.txt` | S1 syslog settings |
 | `monitor.py` | Ping monitor with up/down alert logging |
+| `09-monitoring-and-alerts.pkt` | The built Packet Tracer lab, ready to open and test |

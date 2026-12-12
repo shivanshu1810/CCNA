@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab. Lab 5 of the 6-lab office network series. Start from the finished Project 7 file and save a copy as `08-troubleshoot-an-outage.pkt`.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`08-troubleshoot-an-outage.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** One PC has lost connectivity while everyone else is fine. Find the cause, fix it, and write it up like a closed support ticket.
 
@@ -81,3 +81,4 @@ Once this one is easy, repeat the lab with one of these instead. Diagnose withou
 | --- | --- |
 | `configs/S1-fault.txt` | Shuts down the Staff-PC2 port |
 | `configs/S1-fix.txt` | Brings the port back up |
+| `08-troubleshoot-an-outage.pkt` | The built Packet Tracer lab, ready to open and test |

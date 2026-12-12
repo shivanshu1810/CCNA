@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab. Lab 3 of the 6-lab office network series. Start from the finished Project 5 file and save a copy as `06-fix-dhcp.pkt`.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`06-fix-dhcp.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** A PC cannot get an IP address. Find why, fix it, and verify the PC gets the right lease.
 
@@ -61,3 +61,4 @@ Check in this order and write down what you see at each step:
 | --- | --- |
 | `configs/R1-dhcp-working.txt` | Correct STAFF and GUEST pools |
 | `configs/R1-dhcp-fault.txt` | The fault to introduce in Part 2 |
+| `06-fix-dhcp.pkt` | The built Packet Tracer lab, ready to open and test |

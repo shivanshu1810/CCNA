@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer lab. Lab 2 of the 6-lab office network series. Start from the finished Project 4 file and save a copy as `05-staff-and-guest-vlans.pkt`.
 
-**Status:** Ready to build in Packet Tracer. My screenshots and results go in the last section after I run it.
+**Status:** Packet Tracer file built (`05-staff-and-guest-vlans.pkt` in this folder, devices cabled and configured). My test results and screenshots go in the last section after I open it and run the checks.
 
 **Goal:** Separate staff and guests onto two VLANs, and prove a guest PC cannot reach a staff PC.
 
@@ -76,3 +76,4 @@ Test 4 failing is the point of this lab. If it replies, check the ACL is applied
 | --- | --- |
 | `configs/R1.txt` | Subinterfaces and guest ACL |
 | `configs/S1.txt` | VLANs, access ports and trunk |
+| `05-staff-and-guest-vlans.pkt` | The built Packet Tracer lab, ready to open and test |
